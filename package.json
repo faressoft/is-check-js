@@ -1,0 +1,45 @@
+{
+  "name": "is-check-js",
+  "version": "1.0.0",
+  "description": "A comprehensive utility library for type checking and validation",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "type": "module",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "test:watch": "node --experimental-vm-modules node_modules/jest/bin/jest.js --watch",
+    "test:coverage": "node --experimental-vm-modules node_modules/jest/bin/jest.js --coverage"
+  },
+  "keywords": [
+    "type-check",
+    "validation",
+    "utility",
+    "is",
+    "check",
+    "types",
+    "javascript",
+    "nodejs"
+  ],
+  "author": "Mohammad Fares <faressoft.com@gmail.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/faressoft/is-check-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/faressoft/is-check-js/issues"
+  },
+  "homepage": "https://github.com/faressoft/is-check-js#readme",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "lib/",
+    "README.md"
+  ]
+}
